@@ -1,0 +1,250 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 1440px;
+    margin: 0 auto;
+    background: #f2f2f2;
+    scroll-behavior: smooth;
+}
+
+/* NAVIGATION */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 1440px;
+    height: 80px;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    z-index: 1000;
+}
+
+.navbar nav a {
+    margin-left: 40px;
+    text-decoration: none;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    color: #000;
+}
+
+/* SECTIONS .section {
+    min-height: 944px;
+    padding: 0 100px;
+}
+*/
+
+.section {
+    min-height: 100vh;
+    padding: 0 100px;
+}
+
+/* HERO */
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subtitle {
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    color: #c300ff;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 64px;
+    margin-bottom: 30px;
+}
+
+.hero p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #555;
+    max-width: 550px;
+}
+
+/* Wellen Portrait */
+
+.hero-wave {
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 720px;  /* Passe an dein Bild an */
+    height: 629px;
+    object-fit: cover;
+    z-index: 0;    /* Hintergrund */
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+/* BUTTONS */
+
+.lila {
+    color: #c300ff;
+}
+
+.btn-primary {
+    background: #c300ff;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    margin-top: 30px;
+}
+
+.btn-outline {
+    border: 1px solid black;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    color:  #c300ff;
+}
+
+
+
+.small {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* CONTENT CARDS */
+
+.space {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.space2 {
+    margin-top: 100px;
+}
+
+.space3 {
+   margin-top: 30px;
+}
+
+.content-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 1200px;
+    height: 600px;
+    background: white;
+    border-radius: 25px;
+    display: flex;
+    overflow: hidden;
+}
+
+.card-text {
+    width: 50%;
+    padding: 80px;
+}
+
+.card-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.card-text p {
+    font-family: 'Nunito', sans-serif;
+    font-size: 20px;
+}
+
+.card-image {
+    width: 50%;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FOOTER */
+
+.kontakt {
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    color:  #c300ff;
+}
+
+.kontakt-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;                /* Abstand Icon ↔ Text */
+}
+
+.kontakt-icon {
+    width: 22px;
+    height: 22px;
+}
+
+
+.footer {
+    height: 419px;
+    position: relative;
+    background: #f2f2f2;
+    text-align: center;
+    padding-top: 120px;
+}
+
+.footer-content {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+}
+
+/* Active Navigation */
+.navbar nav a.active {
+    border-bottom: 2px solid #c300ff;
+    padding-bottom: 4px;
+}
+
+/* Logo */
+.logo {
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+
